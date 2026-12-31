@@ -1,0 +1,9 @@
+﻿.venv/
+.env
+.env.*
+!.env.example
+.vscode/
+__pycache__/
+*.pyc
+data/
+logs/
